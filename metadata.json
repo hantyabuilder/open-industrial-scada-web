@@ -1,0 +1,6 @@
+{
+  "name": "open-industrial-scada-web",
+  "description": "Web-Based Industrial SCADA & PLC/Modbus Telemetry Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
